@@ -1,0 +1,3 @@
+﻿date_local,stage,task,session_id,model,reasoning_effort,selection_rationale,capabilities_used,outcome,evidence_path,commit_ref
+2026-12-02,Understand,Assess problem and competition scope,,,,,Workspace document inspection and first-party web research,Decision brief and interview guide prepared for owner review,evidence/01-understand/BRIEF.md,
+2026-12-02,Plan,Design two-week restricted web MVP,,,,,Workspace inspection and official documentation research,Architecture contracts and ticket plan prepared,evidence/02-plan/README.md,
